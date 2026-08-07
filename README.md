@@ -1,23 +1,23 @@
-Automação do Processo de Solicitação e Aprovação de Férias com Microsoft Power Platform
+# Automação do Processo de Solicitação e Aprovação de Férias com Microsoft Power Platform
 
-Nome do projeto: Solicitação de férias automatizada
+## Nome do projeto: Solicitação de férias automatizada
 
-Desenvolvido por: Felipe Coelho
+### Desenvolvido por: Felipe Coelho
 
-Sobre o projeto: Automatizar o processo de solicitação de férias da empresa, permitindo o gerenciamento das solicitações através de um aplicativo criado no Power Apps, integrado ao SharePoint e ao Power Automate para controle, aprovação e atualização automática de status.
+### Sobre o projeto: Automatizar o processo de solicitação de férias da empresa, permitindo o gerenciamento das solicitações através de um aplicativo criado no Power Apps, integrado ao SharePoint e ao Power Automate para controle, aprovação e atualização automática de status.
 
-Tecnologias usadas:  
+### Tecnologias usadas:  
 
-SharePoint | 
-Power Apps | 
-Power Automate |
-Outlook 
+### SharePoint | 
+### Power Apps | 
+### Power Automate |
+### Outlook 
 
 <img width="1920" height="1080" alt="Arquitetura da projeto" src="https://github.com/user-attachments/assets/c14be8f5-9dc7-4bb3-9674-8b523ccee3da" />
 
 
 
-SharePoint: Banco de Dados
+### SharePoint: Banco de Dados
 
 Sempre que alguém enviar uma solicitação, ela será salva numa lista do SharePoint. 
 No banco de dados criei as colunas Titulo (cargo), Colaborador, Data de inicio, Data final, Observação, Status. 
@@ -28,7 +28,7 @@ Ao criar o formulário no POWER APPS conectamos os dados do SharePoint e deixamo
 ____________________________________________________________________________
 
 
-Power Apps:
+### Power Apps:
 
 Formulário que o colaborador preenche. 
 
@@ -61,7 +61,7 @@ NewForm(Form1).
 ___________________________________________________________________________________________
 
 
-Power Automate: 
+### Power Automate: 
 
 Definição geral da ferramente para esse projeto: 
 
@@ -102,7 +102,7 @@ Adicionar uma ação do outlook para envio de email Enviar um email (V2) Configu
 _____________________________________________________________________________________________________________________________
 
 
-APROVAÇÃO DO GESTOR 
+### APROVAÇÃO DO GESTOR 
 
 Vamos definir o o fluxo da seguinte forma:  
 
@@ -114,7 +114,7 @@ No Power automate após a açao do email adicionamos mais uma ação de “Inici
 <img width="1082" height="632" alt="image" src="https://github.com/user-attachments/assets/1be72015-2bc6-4b03-a0c7-8fffe3cf302f" />
 
 
-CONDIÇÃO: 
+### CONDIÇÃO: 
 
 Após a ação "Iniciar e aguardar uma aprovação", adicionamos uma ação de Condição para validar a resposta do gestor. 
 
@@ -170,7 +170,7 @@ Dessa forma, quando o gestor rejeita a solicitação, o SharePoint atualiza auto
 ___________________________________________________________________________________________________________________________
 
 
-Conclusão final do projeto:  
+## Conclusão final do projeto:  
 
 Desenvolvi um processo de automação corporativo para solicitação de ferias, permitindo que o colaborador tenha facil acesso a pedido de ferias e que o gestor tenha informações centralizadas, estruturada de forma mais agil e automazadas para aprovações o rejeições sobre as solicitações. 
 
